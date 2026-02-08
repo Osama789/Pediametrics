@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">PediaMetrics</string>
+    <string name="navigation_drawer_open">open</string>
+    <string name="navigation_drawer_close">close</string>
+    <string name="settings">settings\n</string>
+    <string name="home">home</string>
+    <string name="welcome_message">Welcome to the PediaMetrics !</string>
+    <string name="prescription"><u>Prescription</u></string>
+    <string name="about_section">Our Pediatric Dose Calculation App is designed to simplify and speed up the process of calculating medication doses for children. By allowing easy input of age or weight, the app provides quick and accurate dose calculations, supporting both caregivers and healthcare professionals. We aim to offer a reliable tool that enhances medication safety, while always encouraging consultation with a healthcare provider. Thank you for making us a part of your care routine!</string>
+    <string-array name="age_units">
+        <item>Days</item>
+        <item>Months</item>
+        <item>Years</item>
+    </string-array>
+
+</resources>
+

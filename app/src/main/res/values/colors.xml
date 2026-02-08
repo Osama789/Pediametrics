@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#0293EF</color>
+    <color name="colorPrimaryDark">#0272B8</color>
+    <color name="colorAccent">#03DAAF</color>
+    <color name="buttonColor">#FA2FAFE6</color>
+    <color name="textcolor">#FAE62F3B</color>
+    <color name="grey">#858282</color>
+    <color name="Result">#04C717</color>
+    <color name="icon_color">#FFFFFF</color> <!-- Example icon color -->
+
+
+
+</resources>

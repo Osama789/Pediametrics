@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:layout_scrollFlags="scroll|enterAlways">
+
+        <!-- Centered title -->
+        <TextView
+            android:id="@+id/toolbar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculation Zone"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-smallcaps"
+            android:layout_gravity="center" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Content Section -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:padding="10dp">
+
+        <!-- 1/2 Section for Item Details -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@android:color/white"
+            android:elevation="5dp"
+            android:padding="1dp"
+            android:layout_weight="1.1">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:paddingBottom="10dp">
+
+                <!-- Medicine Image -->
+                <ImageView
+                    android:id="@+id/medicine_image"
+                    android:layout_width="100dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:src="@drawable/default_medicine" />
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <!-- Name -->
+                    <TextView
+                        android:id="@+id/detail_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Name"
+                        android:textStyle="bold"
+                        android:textSize="24sp" />
+
+                    <!-- Dosage -->
+                    <TextView
+                        android:id="@+id/detail_dosage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dosage"
+                        android:textSize="12sp"
+                        android:textStyle="italic"
+                        android:paddingTop="0dp" />
+
+                    <!-- Medicine Type -->
+                    <TextView
+                        android:id="@+id/detail_MediType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MediType"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp" />
+
+                    <!-- Medicine Ingredient -->
+                    <TextView
+                        android:id="@+id/detail_MediGr"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MediGr"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp" />
+
+                    <!-- Manufacturer -->
+                    <TextView
+                        android:id="@+id/detail_Manufr"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Manufr"
+                        android:textSize="16sp"
+                        android:textColor="@color/buttonColor"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+            <!-- Indication details -->
+            <!-- Indication clickable text -->
+            <TextView
+                android:id="@+id/detail_indication"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#CCECFB"
+                android:clickable="true"
+                android:drawableRight="@drawable/ic_down"
+                android:focusable="true"
+                android:padding="4dp"
+                android:text="Indication "
+                android:textSize="18sp"
+                android:elevation="5dp"
+                />
+
+            <!-- ScrollView for Indication Description -->
+            <ScrollView
+                android:id="@+id/indication_scrollview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/indication_description"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Indication details go here."
+                    android:textSize="15sp"
+                    android:padding="4dp"
+                    android:justificationMode="inter_word"
+                    />
+            </ScrollView>
+
+        </LinearLayout>
+
+
+        <!-- 1/2 Section for Calculator and Result -->
+
+        <LinearLayout
+            android:id="@+id/calculator_section"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.6"
+            android:background="#EEF0F0"
+            android:elevation="5dp"
+            android:orientation="vertical"
+            android:padding="10dp"
+
+            >
+
+            <!-- Calculator Type A (for weight input) -->
+            <LinearLayout
+                android:id="@+id/calculator_a"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:text="Enter weight (kg):"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/input_weight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/edittext_background"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="sans-serif"
+                    android:hint="Weight in kg"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textColorHint="@color/grey"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!-- Calculator Type B (for age input) -->
+            <LinearLayout
+                android:id="@+id/calculator_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="5dp"
+                android:visibility="gone"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Enter Age:"
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/input_age"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/edittext_background"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="sans-serif"
+                    android:hint="Enter Age..."
+                    android:inputType="number"
+                    android:padding="12dp"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textColorHint="@color/grey"
+                    android:textSize="16sp" />
+
+                <Spinner
+                    android:id="@+id/age_unit_spinner"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+
+                    android:entries="@array/age_units"
+
+                    android:padding="8dp"
+                    android:background="@drawable/roundshape"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <!-- Button to calculate -->
+            <Button
+                android:id="@+id/calculate_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/button_shape"
+                android:elevation="10dp"
+                android:fontFamily="sans-serif-black"
+                android:text="Calculate"
+                android:textSize="12dp"
+                tools:ignore="TextSizeCheck" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/result_section"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@android:color/white"
+            android:layout_weight="0.9"
+            android:padding="20dp">
+
+            <!-- Title for the prescription result -->
+            <TextView
+                android:id="@+id/result_direction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:fontFamily="monospace"
+                android:textSize="22sp"
+                android:text="&quot;Prescription&quot;"
+
+                android:layout_gravity="center"
+                android:textColor="#295F85"/>
+
+            <!-- Section for Medicine Name -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="30dp">
+
+                <TextView
+                    android:id="@+id/medicine_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medicine Name :  "
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/black"/>
+
+                <TextView
+                    android:id="@+id/medicine_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textStyle="normal"
+                    android:textSize="18sp"
+                    android:visibility="gone"
+                    android:textColor="@color/Result"/>
+            </LinearLayout>
+
+            <!-- Section for Pediatric Dose -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:id="@+id/dose_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pediatric Dose :  "
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/black"/>
+
+                <TextView
+                    android:id="@+id/pediatric_dose"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textStyle="normal"
+                    android:visibility="gone"
+                    android:textSize="18sp"
+                    android:textColor="@color/Result"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

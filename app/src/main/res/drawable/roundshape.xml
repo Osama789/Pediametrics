@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shape background (your original background color) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#DADBDB" />
+            <corners android:radius="8dp" /> <!-- or whatever corner radius you want -->
+        </shape>
+    </item>
+
+    <!-- Dropdown icon (aligned to the end) -->
+    <item
+        android:drawable="@drawable/ic_down"
+        android:gravity="end|center_vertical"
+        android:right="5dp"/>
+
+</layer-list>

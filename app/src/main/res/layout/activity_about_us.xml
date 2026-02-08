@@ -1,0 +1,322 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/about_tool"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:layout_scrollFlags="scroll|enterAlways">
+
+        <!-- Centered title -->
+        <TextView
+            android:id="@+id/about_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About Zone"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-smallcaps"
+            android:layout_gravity="center" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top Picture -->
+            <ImageView
+                android:id="@+id/about_us_top_image"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:scaleType="fitXY"
+                android:src="@drawable/image1"
+                android:contentDescription="About Us Top Image"/>
+
+            <!-- About PediaMetrics Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About PediaMetrics"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:padding="12dp"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="#FFFFFF">
+                <!-- Divider Line -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/grey"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Description TextView -->
+                <TextView
+                    android:id="@+id/about_description"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/about_section"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:lineSpacingExtra="4dp"
+                    android:paddingTop="8dp"
+                    android:justificationMode="inter_word"
+
+                    android:paddingBottom="16dp"/>
+
+            </LinearLayout>
+
+            <!-- Disclaimer Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disclaimer"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:padding="12dp"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="#FFFFFF">
+                <!-- Divider Line -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/grey"
+                    android:layout_marginBottom="16dp"/>
+                <!-- Paragraph 1 -->
+                <TextView
+                    android:id="@+id/disclaimerPara1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="We’re here to make pediatric dosing easier for you, but it’s important to remember that this app is a helpful tool, not a replacement for professional medical advice."
+                    android:textSize="16sp"
+                    android:justificationMode="inter_word"
+                    android:textColor="#444444"
+                    android:paddingBottom="8dp"/>
+
+                <!-- Bullet Point Header -->
+                <TextView
+                    android:id="@+id/bulletHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A few important points to keep in mind :"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FD6D6D"
+                    android:paddingBottom="2dp"/>
+
+                <!-- Bullet Points -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/point1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• Always consult your healthcare professional to confirm the correct dose before giving any medication."
+                        android:textSize="16sp"
+                        android:justificationMode="inter_word"
+
+                        android:textColor="#444444"
+                        android:paddingBottom="6dp"/>
+
+                    <TextView
+                        android:id="@+id/point2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• While our app follows standard dosing guidelines, every child is unique, and doses may need adjustment."
+                        android:textSize="16sp"
+                        android:justificationMode="inter_word"
+
+                        android:textColor="#444444"
+                        android:paddingBottom="6dp"/>
+
+                    <TextView
+                        android:id="@+id/point3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• Make sure all inputs like weight, age, and medication concentration are accurate for best results."
+                        android:textSize="16sp"
+                        android:justificationMode="inter_word"
+
+                        android:textColor="#444444"
+                        android:paddingBottom="6dp"/>
+
+                    <TextView
+                        android:id="@+id/point4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• We’re here to support you, but we can’t take responsibility for any issues that arise from using this app—so please use it responsibly."
+                        android:textSize="16sp"
+                        android:justificationMode="inter_word"
+
+                        android:textColor="#444444"
+                        android:paddingBottom="6dp"/>
+                </LinearLayout>
+
+                <!-- Closing Statement -->
+                <TextView
+                    android:id="@+id/disclaimerClosing"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="By using this app, you acknowledge that it’s a great resource, but your healthcare provider is always the final authority when it comes to your child’s health."
+                    android:textSize="16sp"
+                    android:justificationMode="inter_word"
+
+                    android:textColor="#444444"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="20dp"/>
+            </LinearLayout>
+
+
+            <!-- Developer Cards -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About Us"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:paddingBottom="15dp"
+                    />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:src="@drawable/profile11"
+                            android:layout_marginRight="16dp"
+                            android:scaleType="centerCrop"
+                            app:shapeAppearanceOverlay="@style/roundedImageView"
+
+                            android:contentDescription="Developer 1"/>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Md. Mahbubur Rahman"
+                                android:textStyle="bold"
+                                android:textSize="18sp"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Email: immahbubsuhan2000@gmail.com"
+                                android:textColor="#2E0808"
+                                android:autoLink="email"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="LinkedIn: https://www.linkedin.com/in/md-mahbubur-rahman-5396b1341"
+                                android:textColor="#2E0808"
+                                android:autoLink="web"/>
+
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:src="@drawable/profile22"
+                            android:layout_marginRight="16dp"
+                            android:scaleType="centerCrop"
+                            app:shapeAppearanceOverlay="@style/roundedImageView"
+
+                            android:contentDescription="Developer 2"/>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Osama Abdul Hannan"
+                                android:textStyle="bold"
+                                android:textSize="18sp"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Email: osama.gbd.oah@gmail.com"
+                                android:textColor="#1E211E"
+                                android:autoLink="email"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="LinkedIn: https://www.linkedin.com/in/osama-abdul-hannan-0b911923b"
+                                android:textColor="#2E0808"
+                                android:autoLink="web"/>
+
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
